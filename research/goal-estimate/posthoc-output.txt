@@ -1,0 +1,22 @@
+2009-10 strata 15 clusters 31 strata with one cluster 0
+2011-12 strata 14 clusters 31 strata with one cluster 0
+
+1. Control 3 again, second implementation: gain x1000 4.45 [-1.51, 9.81], slope -0.36
+2. Cycles swapped:                         gain x1000 3.59 [-1.44, 6.14], slope -0.40
+3. Men only:                               gain x1000 4.78 [-1.42, 10.27], slope -0.44
+   Women only:                             gain x1000 10.29 [0.50, 19.30], slope -0.57
+4. Invented outcome, true slope -0.70:     gain x1000 16.37 [9.51, 22.73], slope -0.69
+   Invented outcome, true slope 0:         gain x1000 -0.37 [-2.67, 0.77], slope -0.03
+
+Confounding, both cycles: share above 500 and mean drinks
+  men             71.6%  2804 mL
+  women           59.4%  2207 mL
+  18-39           70.2%  2618 mL
+  40-60           65.0%  2640 mL
+  over 60         58.8%  2092 mL
+  under 65 kg     55.1%  2073 mL
+  65-95 kg        65.0%  2541 mL
+  95 kg and over  76.8%  2835 mL
+
+Over 60s whose HSE goal is below EFSA's amount: 9.0%
+Mean height used for Current - height: men 176.2 women 162.1

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Matches surfaceContainer, so launch fades into the first frame. -->
+    <color name="window_background">#FFE9EEF5</color>
+    <color name="launcher_background">#FF00658E</color>
+</resources>

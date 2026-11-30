@@ -1,0 +1,7 @@
+* text=auto
+gradlew text eol=lf
+*.bat text eol=crlf
+*.jar binary
+
+# PASS-MARK.sha256 and data.sha256 only check out if these bytes never change.
+research/** -text
